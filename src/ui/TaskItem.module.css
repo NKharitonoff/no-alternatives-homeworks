@@ -1,0 +1,26 @@
+.task{
+    padding: 5px 10px;
+    width: 300px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.default {
+    border: 2px solid black;
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.highPriority {
+    border: 2px solid black;
+    border-radius: 10px;
+    background: #fba675;
+}
+
+.selected {
+    border-color: blue;
+}
+
+.statusDone {
+    text-decoration-line: line-through;
+}
